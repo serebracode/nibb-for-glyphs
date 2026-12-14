@@ -4,9 +4,11 @@ Nibb is a simple calligraphic tool with a native UI for quickly creating nib str
 
 ## Download
 
-**[Download Nibb for macOS](https://github.com/serebracode/nibb-for-glyphs/raw/refs/heads/main/Nibb-for-Glyphs.pkg)**
+## Download 60-day trial version
 
-The current public build is the Basic edition. It supports Glyphs 3 and Glyphs 4 on macOS 12 or later and includes a 60-day free trial.
+**[Download the 60-day trial version](https://github.com/serebracode/nibb-for-glyphs/raw/refs/heads/main/Nibb-for-Glyphs.pkg)**
+
+The current build supports Glyphs 3 and Glyphs 4 and includes a 60-day free trial.
 
 ## Features
 
@@ -21,7 +23,7 @@ The current public build is the Basic edition. It supports Glyphs 3 and Glyphs 4
 
 ### Planned
 
-The Pro edition is being developed separately. Planned Pro features include:
+Planned features include:
 
 - Pen-pressure sensitivity for supported tablets.
 - Rectangular nib support.
