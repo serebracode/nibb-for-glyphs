@@ -1,0 +1,8 @@
+# This repository is a public release surface, not a development checkout.
+.DS_Store
+*.zip
+*.dmg
+*.license
+*.key
+private.key
+public.key
