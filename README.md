@@ -3,7 +3,7 @@
 Nibb is a simple calligraphic tool with a native UI for quickly creating nib strokes in Glyphs 3 or later.
 
 ## **[Download](https://github.com/serebracode/nibb-for-glyphs/raw/refs/heads/main/Nibb-for-Glyphs.pkg)**
-60-day trial version
+Now available: a 60-day trial version of Nibb
 
 ## Features
 
