@@ -31,15 +31,10 @@ the plug-in bundle.
 - Erase the last Nibb, all Nibbs on the current layer, or all Nibbs in the glyph.
 - Offline license-file activation with a 60-day free trial.
 
-### Planned
+### Coming soon
 
-Planned features include:
-
-- Pen-pressure sensitivity for supported tablets.
-- Rectangular nib support.
-- Background-layer drawing and background Nibb management.
-
-The planned feature list may change as development and Glyphs compatibility testing continue.
+A rectangular nib, pen-pressure sensitivity for tablets, drawing on and
+deleting from the background layer, and dark mode.
 
 ## Installation
 
