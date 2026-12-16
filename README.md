@@ -36,6 +36,15 @@ the plug-in bundle.
 A rectangular nib, pen-pressure sensitivity for tablets, drawing on and
 deleting from the background layer, and dark mode.
 
+## How Nibb differs
+
+**Nibb draws outlines directly.** Draw a stroke with the nib, then edit the resulting closed Bézier outline with the standard Glyphs tools. There is no live stroke skeleton to maintain or expand.
+
+- **[Glyphs 4 Pen Points](https://handbook.glyphsapp.com/strokes/#pen-points)** let you vary the width, height, and angle of a stroke along an editable path. Use them when you want to keep shaping the stroke by editing its centreline and pen points.
+- **[LTTR/INK](https://www.lttrink.com/documentation/basics-lttrink-glyphs/)** is built around a skeleton-based workflow. You edit the skeleton and its nib settings to shape the stroke; [stroke styles](https://www.lttrink.com/documentation/stroke-styles-lttrink-glyphs/) let you reuse settings across glyphs.
+
+Use Nibb when you want to **draw first and refine the actual outline next**.
+
 ## Installation
 
 1. Download `Nibb-for-Glyphs.pkg`.
