@@ -28,13 +28,17 @@ the plug-in bundle.
 - Oval nib for creating calligraphic strokes.
 - Adjustable angle, width and weight.
 - Continuous stroke preview and editable Glyphs outlines.
-- Erase the last Nibb, all Nibbs on the current layer, or all Nibbs in the glyph.
+- Delete the last Nibb, all Nibbs on the current layer, or all Nibbs in the glyph.
 - Offline license-file activation with a 60-day free trial.
 
-### Coming soon
+### Nibb 2.0 — in development
 
-A rectangular nib, pen-pressure sensitivity for tablets, drawing on and
-deleting from the background layer, and dark mode.
+- Rectangular nib for flat-edged strokes.
+- Pen-pressure sensitivity for compatible tablets.
+- Drawing on and deleting Nibb strokes from the background layer.
+- Dark mode.
+- Automatic update checks.
+- Improved outline geometry, targeting up to 30% fewer points in generated outlines.
 
 ## How Nibb differs
 
