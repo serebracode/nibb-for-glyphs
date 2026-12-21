@@ -40,6 +40,10 @@ the plug-in bundle.
 - Automatic update checks.
 - Improved outline geometry, targeting up to 30% fewer points in generated outlines.
 
+### Drawing scale and outline quality
+
+The quality and detail of a generated outline depend on the combination of the Glyphs editor zoom level, the nib width, and the length of the stroke. Changing any of these can affect how closely the outline follows your gesture and how many Bézier nodes are needed. For fine details, try zooming in and drawing a shorter stroke.
+
 ## How Nibb differs
 
 **Nibb draws outlines directly.** Draw a stroke with the nib, then edit the resulting closed Bézier outline with the standard Glyphs tools. There is no live stroke skeleton to maintain or expand.
