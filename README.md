@@ -3,7 +3,7 @@
 Nibb is a simple calligraphic tool with a native UI for quickly creating nib strokes in Glyphs 3 or later.
 
 ## **[Download](https://github.com/serebracode/nibb-for-glyphs/raw/refs/heads/main/Nibb-for-Glyphs.pkg)**
-Now available: a 60-day trial version of Nibb
+60-day free trial.
 
 ## System requirements
 
@@ -22,25 +22,12 @@ the plug-in bundle.
 
 ## Features
 
-### Available now
-
 - Native floating UI for Glyphs 3 and Glyphs 4.
 - Oval nib for creating calligraphic strokes.
 - Adjustable angle, width and weight.
 - Continuous stroke preview and editable Glyphs outlines.
 - Delete the last Nibb, all Nibbs on the current layer, or all Nibbs in the glyph.
 - Offline license-file activation with a 60-day free trial.
-
-### Nibb 2.0 — in development
-
-- Rounded rectangular nib for broad, flat-edged calligraphic strokes.
-- Pen-pressure sensitivity for compatible tablets, with Plain, Firm and Soft modes.
-- Edge Nibb mode for narrow strokes while holding Option.
-- Drawing on and deleting Nibb strokes from the background layer.
-- More stable live preview and automatic refinement of the central outline, aiming for fewer Bézier nodes while preserving the nib terminals.
-- Live nib footprint at the cursor with current width, weight, angle and shape.
-- Green and red cursor feedback to help choose a suitable drawing scale.
-- Dark mode and automatic update checks.
 
 ### Drawing scale and outline quality
 
