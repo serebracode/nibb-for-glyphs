@@ -29,6 +29,17 @@ the plug-in bundle.
 - Delete the last Nibb, all Nibbs on the current layer, or all Nibbs in the glyph.
 - Offline license-file activation with a 60-day free trial.
 
+### In development
+
+- Rounded rectangular nib for broad, flat-edged calligraphic strokes.
+- Pen-pressure sensitivity for compatible tablets, with Plain, Firm and Soft modes.
+- Edge Nibb mode for narrow strokes while holding Option.
+- Drawing on and deleting Nibb strokes from the background layer.
+- More stable live preview and automatic refinement of the central outline, aiming for fewer Bézier nodes while preserving the nib terminals.
+- Live nib footprint at the cursor with current width, weight, angle and shape.
+- Green and red cursor feedback to help choose a suitable drawing scale.
+- Dark mode and automatic update checks.
+
 ### Drawing scale and outline quality
 
 The quality and detail of a generated outline depend on the combination of the Glyphs editor zoom level, the nib width, and the length of the stroke. Changing any of these can affect how closely the outline follows your gesture and how many Bézier nodes are needed. For fine details, try zooming in and drawing a shorter stroke.
